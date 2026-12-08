@@ -1,0 +1,15 @@
+
+# Compiled files
+*.exe
+*.obj
+*.o
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code local settings
+.vscode/
+
+# Temporary files
+*.tmp

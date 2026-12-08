@@ -1,0 +1,4 @@
+Matrix Size,Kernel Time (ms),Total GPU Time (ms)
+500,1.4566,2.99466
+1000,9.70708,14.8199
+1500,32.3308,45.2124
